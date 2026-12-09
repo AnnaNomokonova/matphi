@@ -10,6 +10,8 @@
 - [`docs/experiment.md`](docs/experiment.md) — анализ опубликованных результатов и правила их интерпретации.
 - [`analysis/model_comparison.py`](analysis/model_comparison.py) — воспроизводимый расчёт модальных коэффициентов и графиков.
 - [`docs/figures/`](docs/figures/model-profiles-and-motion.png) — рассчитанные графики и CSV коэффициентов.
+- [`presentation/string_vibrations.pptx`](presentation/string_vibrations.pptx) — презентация по проекту, оформленная по предоставленному шаблону.
+- [`presentation/create_presentation.py`](presentation/create_presentation.py) — исходный скрипт для пересборки презентации.
 
 ## Главный вывод
 
@@ -26,3 +28,10 @@ python analysis/model_comparison.py
 ```
 
 Скрипт использует зависимости из `requirements.txt` и создаёт графики и таблицу коэффициентов в `docs/figures/`. Расчётные уровни являются модальными амплитудами модели, а не измеренными уровнями звукового давления.
+
+Для пересборки презентации установите `python-pptx` и выполните из корня репозитория:
+
+```bash
+python -m pip install python-pptx
+python presentation/create_presentation.py
+```
